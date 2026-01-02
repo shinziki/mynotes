@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "906074870225",
+    "project_id": "mynotes-flutter-project-4beab",
+    "storage_bucket": "mynotes-flutter-project-4beab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906074870225:android:3b1ff3e90a94c3266e50f0",
+        "android_client_info": {
+          "package_name": "com.sherwin.mynotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC4m_68AK4o0cTW4RBMYKQM_ExwX2qAng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
